@@ -1,0 +1,6 @@
+# Python dependencies for the Sales Analytics Dashboard project
+# Install with:  pip install -r requirements.txt
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+openpyxl>=3.1
